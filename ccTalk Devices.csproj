@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{57417D69-5254-4E4A-B7AE-0220FD27D45C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CcTalkDevices</RootNamespace>
+    <AssemblyName>ccTalk Devices</AssemblyName>
+    <ApplicationIcon>wh ccTalk.ico</ApplicationIcon>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;dotNET20; DEMO_APP;DES_SUPPORT</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>
+    </DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>dotNET20, DEMO_APP; DES_SUPPORT</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>1701;1702;1591;1592;1573;1571;1570;1572;1574</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'CCV Spezial|AnyCPU'">
+    <OutputPath>bin\CCV_Special\</OutputPath>
+    <DefineConstants>dotNET20, DEMO_APP; CCV_SPECIAL</DefineConstants>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CcTalkCommLib2">
+      <HintPath>.\CcTalkCommLib2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ECBCurrencyList.cs" />
+    <Compile Include="USBCS_Accelerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Accelerator.Designer.cs">
+      <DependentUpon>USBCS_Accelerator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Cashless.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Cashless.Designer.cs">
+      <DependentUpon>USBCS_Cashless.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_ChangeGiver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_ChangeGiver.Designer.cs">
+      <DependentUpon>USBCS_ChangeGiver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_EscrowSorter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_EscrowSorter.Designer.cs">
+      <DependentUpon>USBCS_EscrowSorter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_AntiPin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_AntiPin.Designer.cs">
+      <DependentUpon>USBCS_AntiPin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Payout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Payout.Designer.cs">
+      <DependentUpon>USBCS_Payout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Peripheral.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Peripheral.Designer.cs">
+      <DependentUpon>USBCS_Peripheral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Feeder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Feeder.Designer.cs">
+      <DependentUpon>USBCS_Feeder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Scale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Scale.designer.cs">
+      <DependentUpon>USBCS_Scale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Selector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Selector.Designer.cs">
+      <DependentUpon>USBCS_Selector.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_SerialBillDispenser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_SerialBillDispenser.Designer.cs">
+      <DependentUpon>USBCS_SerialBillDispenser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Validator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Validator.Designer.cs">
+      <DependentUpon>USBCS_Validator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="USBCS_Accelerator.resx">
+      <DependentUpon>USBCS_Accelerator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Cashless.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>USBCS_Cashless.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_ChangeGiver.resx">
+      <DependentUpon>USBCS_ChangeGiver.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_EscrowSorter.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>USBCS_EscrowSorter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_AntiPin.resx">
+      <DependentUpon>USBCS_AntiPin.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Payout.resx">
+      <DependentUpon>USBCS_Payout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Peripheral.resx">
+      <DependentUpon>USBCS_Peripheral.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Feeder.resx">
+      <DependentUpon>USBCS_Feeder.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Scale.resx">
+      <DependentUpon>USBCS_Scale.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Selector.resx">
+      <DependentUpon>USBCS_Selector.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_SerialBillDispenser.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>USBCS_SerialBillDispenser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Validator.resx">
+      <DependentUpon>USBCS_Validator.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Device.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>USBCS_Device.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Main.resx">
+      <DependentUpon>USBCS_Main.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USBCS_Unsupported.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>USBCS_Unsupported.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SystemMenus.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="USBCS_Config.cs" />
+    <Compile Include="USBCS_Device.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Device.Designer.cs">
+      <DependentUpon>USBCS_Device.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Main.Designer.cs">
+      <DependentUpon>USBCS_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USBCS_Unsupported.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USBCS_Unsupported.Designer.cs">
+      <DependentUpon>USBCS_Unsupported.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Peripheral.ico" />
+    <Content Include="Scale.ico" />
+    <Content Include="wh ccTalk.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>
